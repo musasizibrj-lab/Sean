@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skyler IT Services</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+  }
+
+  header {
+    background: #1e293b;
+    padding: 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    margin: 0;
+    color: #38bdf8;
+    font-size: 30px;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 70px 20px;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+    color: #38bdf8;
+  }
+
+  .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: #22c55e;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+  }
+
+  .section {
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .card {
+    background: #1e293b;
+    margin: 10px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 700px;
+  }
+
+  footer {
+    background: #1e293b;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Skyler IT Services</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <h2>Professional IT & Digital Solutions</h2>
+  <p>We build websites, support businesses, and deliver modern IT solutions worldwide.</p>
+
+  <a class="btn" href="https://wa.me/256741954852" target="_blank">
+    Chat on WhatsApp
+  </a>
+</div>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+  <h2>About Skyler</h2>
+  <div class="card">
+    <p>
+      Skyler IT Services is a modern technology company that provides digital solutions for businesses,
+      entrepreneurs, and individuals. We specialize in web development, IT support, system setup, and online branding.
+    </p>
+    <p>
+      Our goal is to help businesses grow online with fast, reliable, and affordable technology services.
+    </p>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<div class="section" id="services">
+  <h2>Our Services</h2>
+
+  <div class="card">
+    <h3>🌐 Website Development</h3>
+    <p>We create modern, responsive websites for businesses, portfolios, and online stores.</p>
+  </div>
+
+  <div class="card">
+    <h3>🖥️ IT Support</h3>
+    <p>We help fix computer issues, software installation, and system troubleshooting.</p>
+  </div>
+
+  <div class="card">
+    <h3>📱 Business Branding</h3>
+    <p>We design logos, business identity, and online presence for your brand.</p>
+  </div>
+
+  <div class="card">
+    <h3>⚙️ System Setup</h3>
+    <p>We set up computers, networks, and digital tools for offices and individuals.</p>
+  </div>
+</div>
+
+<!-- PRICING -->
+<div class="section" id="pricing">
+  <h2>Pricing</h2>
+
+  <div class="card">
+    <p><b>Basic Website:</b> Affordable starter websites</p>
+    <p><b>Business Website:</b> Full professional company site</p>
+    <p><b>Premium Package:</b> Advanced features + design + support</p>
+    <p><i>Contact us on WhatsApp for exact pricing</i></p>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+  <h2>Contact Us</h2>
+
+  <div class="card">
+    <p>📞 Phone: 0741954852</p>
+    <p>💬 WhatsApp: Available 24/7</p>
+
+    <a class="btn" href="https://wa.me/256741954852" target="_blank">
+      Message Us on WhatsApp
+    </a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Skyler IT Services. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
